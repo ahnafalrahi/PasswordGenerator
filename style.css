@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: rgb(33, 33, 33);
+    color: aliceblue;
+}
+
+.container{
+    height: auto;
+    width: 100vw;
+    display: flex;
+    margin-top: 220px;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.t1{
+    margin-bottom: 50px;
+    font-size: 60px;
+}
+
+#pass{
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+
+.buttons{
+    margin-top: 30px;
+}
+
+
+
+.button{
+    border: none;
+    padding: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 30px;
+    /* margin-left: 12px; */
+    cursor: pointer;
+    font-weight: 700;
+    background-color: rgb(92, 165, 255);
+    color: white;
+    margin-left: 40px;
+}
+.passButton{
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    /* margin-left: 12px; */
+    cursor: pointer;
+    background-color:  rgb(20, 169, 57);
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight: 700;
+}
+
+.p{
+    color: rgb(20, 169, 57);
+}
