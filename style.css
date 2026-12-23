@@ -70,3 +70,41 @@ body{
 .p{
     color: rgb(20, 169, 57);
 }
+
+#snowfall{
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.snowflake{
+    position: absolute;
+    top: -20px;
+    color: white;
+    user-select: none;
+    pointer-events: none;
+    animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+    0%{
+        transform: translateY(-20px) translateX(0) rotate(0deg);
+    }
+    100%{
+        transform: translateY(110vh) translateX(50px) rotate(360deg);
+    }
+}
+
+.lengthselect{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#passLength{
+    cursor: pointer;
+    accent-color: rgb(20, 169, 57);
+}

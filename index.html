@@ -7,12 +7,33 @@
 </head>
 <body>
     <div class="container">
+
+        <!-- <div class="captcha">
+            <h1>You Sure Youre not a Robot?</h1>
+            <p id="question">click the vegie</p>
+
+            <div class="capthaoption" id="capthca"></div>
+        </div>
+ -->
+
+
+
+
+
+
         <h1 class="t1">Generate <div class="p">Password.</div></h1>
         <div class="display">
             <input type="text"  id="pass" placeholder="password">
               <div class="buttons">           
-            <button class="passButton">generate password</button>
-            <button class="button">copy</button>
+            <button onclick="createPassword()" class="passButton">generate password</button>
+            <button onclick="copypass()" class="button">copy</button>
+
+                <div class="lengthselect">
+                    <label for="passLength">Password Length</label>
+                    <span id="lengthValue"></span>
+                    <input type="range" id="passLength" min="8" max="16" value="16">
+                </div>
+
         </div>
 
         </div>
@@ -20,6 +41,10 @@
       
 
     </div>
+        <div id="snowfall"></div>
     <script src="script.js"></script>
+
+
+
 </body>
 </html>
